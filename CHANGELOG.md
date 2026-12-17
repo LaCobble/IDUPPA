@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Portfolio README, MIT license, contributing guide, code of conduct and security policy.
-- GitHub CI (Linux checks), release workflow, issue and PR templates, Dependabot.
+- GitHub CI (Linux checks), release workflow, issue and PR templates.
 
 ## [1.0.0] - 2025-02-14
 
